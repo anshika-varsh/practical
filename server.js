@@ -7,7 +7,7 @@ app.use(cookieParser());
 
 app.use(
   session({
-    secret: "secretkey",
+    secret: "123456789",
     resave: false,
     saveUninitialized: true,
   })
